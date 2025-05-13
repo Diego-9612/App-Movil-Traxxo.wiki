@@ -12,7 +12,7 @@ Aquí encontrarás toda la documentación relacionada con el desarrollo del proy
 
 🗂️ [Requisitos funcionales y no funcionales](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
 
-🗂️  [Historias de usuario](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
+🗂️  [Historias de usuario](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/Historias-de-Usuario)
 
 🧩 [Arquitectura y tecnologías utilizadas](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
 
