@@ -1,18 +1,18 @@
-# 📱 Welcome to the App-Movil-Traxxo Wiki!
-Bienvenido a la wiki oficial del proyecto App-Movil-Traxxo, una aplicación móvil diseñada para optimizar la asignación logística del transporte de carga pesada en San Juan de Pasto, Colombia.
+**📱 Welcome to the App-Movil-Traxxo Wiki!** <br>
+<br>Bienvenido a la wiki oficial del proyecto App-Movil-Traxxo, una aplicación móvil diseñada para optimizar la asignación logística del transporte de carga pesada en San Juan de Pasto, Colombia.
 
 Este proyecto fue desarrollado como trabajo de grado en Ingeniería de Software, y propone una solución tecnológica basada en modelos de intermediación digital, adaptada al contexto local y al sector del transporte de carga.
 
-## 🎯 Objetivo del Proyecto
+**🎯 Objetivo del Proyecto** <br>
 Diseñar y desarrollar una aplicación móvil que mejore la eficiencia operativa y fortalezca la competitividad del transporte de carga pesada, mediante funcionalidades clave para transportadores y clientes, como solicitudes de servicio, asignación dinámica, rutas óptimas, seguimiento y calificación de servicios.
 
-## 🧱 Estructura de esta Wiki
+<br>**🧱 Estructura de esta Wiki**
 
 Aquí encontrarás toda la documentación relacionada con el desarrollo del proyecto:
 
 🗂️ [Requisitos funcionales y no funcionales](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
 
-📋 [Historias de usuario](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
+🗂️  [Historias de usuario](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
 
 🧩 [Arquitectura y tecnologías utilizadas](https://github.com/Diego-9612/App-Movil-Traxxo/wiki/_new#)
 
